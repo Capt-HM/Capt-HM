@@ -6,7 +6,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=620&lines=I+build+Android+apps+and+web+platforms;I+monitor+and+secure+networks;Based+on+Earth+%F0%9F%87%B0%F0%9F%87%AA)](https://git.io/typing-svg)
 
-<img src="./plane-takeoff.svg" alt="Animated plane taking off at dawn" width="100%" />
+<img src="./aviation-cyber.svg" alt="Animated scene: air traffic radar, a firewall blocking cyber threats on a network, and a plane taking off" width="100%" />
 
 ![Profile views](https://komarev.com/ghpvc/?username=Capt-HM&label=Profile%20views&color=0e75b6&style=flat)
 
