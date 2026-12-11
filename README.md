@@ -2,9 +2,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Captain%20HM&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Android%20%E2%80%A2%20Web%20%E2%80%A2%20Enterprise%20Networking&descAlignY=60&descSize=18" alt="Aviator Coder banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Capt_HM&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cyber%20%Security%20%E2%80%A2%20Android%20%E2%80%A2%20Web%20%E2%80%A2%20Enterprise%20Networking&descAlignY=60&descSize=18" alt="Captain HM banner" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=620&lines=Final-year+BSc+Computer+Science+student;I+build+Android+apps+and+web+platforms;I+monitor+and+secure+networks;Based+in+Kenya+%F0%9F%87%B0%F0%9F%87%AA)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=620&lines=I+build+Android+apps+and+web+platforms;I+monitor+and+secure+networks;Based+on+Earth+and+Space+%F0%9F%87%B0%F0%9F%87%AA)](https://git.io/typing-svg)
 
 ![Profile views](https://komarev.com/ghpvc/?username=Capt-HM&label=Profile%20views&color=0e75b6&style=flat)
 
@@ -14,11 +14,12 @@
 
 ## 👋 About me
 
-I'm a final-year **BSc Computer Science** student at **Egerton University**, working across three areas that I enjoy mixing together:
+I work across three areas that I enjoy mixing together:
 
+- 🛰️ **Enterprise networking**: Cisco-style networking, GNS3 labs, monitoring and security
+- 🛡️ **Cybersecurity**: red vs blue team labs, SIEM monitoring, and network threat detection
 - 📱 **Android development**: Kotlin and Jetpack Compose apps with real backends
 - 🌐 **Web development**: React and Next.js products, backed by Supabase
-- 🛰️ **Enterprise networking**: Cisco-style networking, GNS3 labs, monitoring and security
 
 I like structured, iterative development: ship a slice, test it on real devices or a real lab, fix what breaks, repeat.
 
