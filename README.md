@@ -4,7 +4,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Capt_HM&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cyber%20%Security%20%E2%80%A2%20Android%20%E2%80%A2%20Web%20%E2%80%A2%20Enterprise%20Networking&descAlignY=60&descSize=18" alt="Captain HM banner" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=620&lines=I+build+Android+apps+and+web+platforms;I+monitor+and+secure+networks;Based+on+Earth+and+Space+%F0%9F%87%B0%F0%9F%87%AA)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=620&lines=I+build+Android+apps+and+web+platforms;I+monitor+and+secure+networks;Based+on+Earth+%F0%9F%87%B0%F0%9F%87%AA)](https://git.io/typing-svg)
+
+<img src="./plane-takeoff.svg" alt="Animated plane taking off at dawn" width="100%" />
 
 ![Profile views](https://komarev.com/ghpvc/?username=Capt-HM&label=Profile%20views&color=0e75b6&style=flat)
 
@@ -23,15 +25,23 @@ I work across three areas that I enjoy mixing together:
 
 I like structured, iterative development: ship a slice, test it on real devices or a real lab, fix what breaks, repeat.
 
-## 🔭 What I'm working on
-
-| | |
-|---|---|
-| 🎓 **Final year project** | **Intelligent Network Health & Threat Monitoring System (INHTMS)**, a solo, two-semester project |
-| 🧪 **Lab work** | A red team vs blue team cybersecurity lab: GNS3, pfSense, Active Directory, Wazuh SIEM |
-| 🌱 **Always learning** | Network telemetry, anomaly detection, and secure backend design |
 
 ## 🚀 Featured projects
+
+#### 🗺️ SkyTrack
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=620&lines=Captain+speaking...;Cleared+for+takeoff+%E2%9C%88%EF%B8%8F;Building+Android+apps+and+secure+networks)](https://git.io/typing-svg)
+
+```
+   NBO ✈ - - - - - - - - - - - - - - ✈ LAX
+   ╰── Ground ── Climb ── Cruise ── Descend ──╯
+```
+
+- ✅ **Pre-flight:** idea, design, and database ready
+- ✅ **Takeoff:** core app running
+- 🛫 **Climb:** live tracking and map view
+- ⬜ **Cruise:** alerts and offline mode
+- ⬜ **Landing:** release and polish
+
 
 ### 🛰️ Intelligent Network Health & Threat Monitoring System (NetMon)
 <!-- [**View repo →**](https://github.com/Capt-HM/Netmon)  -->
@@ -39,16 +49,17 @@ I like structured, iterative development: ship a slice, test it on real devices 
 Network monitoring that collects SNMP data from a simulated MikroTik/RouterOS network, stores time-series metrics, and surfaces live health and threat insights in a real-time dashboard.
 `Python` `pysnmp` `FastAPI` `Flask` `Redis Streams` `TimescaleDB` `scikit-learn` `React` `WebSockets` `GNS3` `Docker`
 
-### 📇 ContactSearchApp
-<!-- [**View repo →**](https://github.com/Capt-HM/CSearch) -->
 
-Android contacts app with fast search, account-synced favorites, and password reset.
-`Kotlin` `Jetpack Compose` `Room` `Supabase`
+## 🔭 What I'm working on
 
-### 🎨 PainterFind
-Web platform that connects customers with painters across Kenya: painter search, bookings, in-app messaging with notifications, and an admin dashboard.
-`React` `Supabase` `Edge Functions` `Row Level Security`
+| | |
+|---|---|
+| 🎓 **Netmon** | **Intelligent Network Health & Threat Monitoring System (INHTMS)**, a solo, intense networking project |
+| 🧪 **Lab work** | A red team vs blue team cybersecurity lab: GNS3, pfSense, Active Directory, Wazuh SIEM |
+| 🌱 **Always learning** | Network telemetry, anomaly detection, and secure backend design |
 
+
+  
 ## 🛠️ Tech stack
 
 <div align="center">
