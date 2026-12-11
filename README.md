@@ -33,13 +33,13 @@ I like structured, iterative development: ship a slice, test it on real devices 
 ## 🚀 Featured projects
 
 ### 🛰️ Intelligent Network Health & Threat Monitoring System (NetMon)
-[**View repo →**](https://github.com/Capt-HM/Netmon)
+` [**View repo →**](https://github.com/Capt-HM/Netmon) `
 
 Network monitoring that collects SNMP data from a simulated MikroTik/RouterOS network, stores time-series metrics, and surfaces live health and threat insights in a real-time dashboard.
 `Python` `pysnmp` `FastAPI` `Flask` `Redis Streams` `TimescaleDB` `scikit-learn` `React` `WebSockets` `GNS3` `Docker`
 
 ### 📇 ContactSearchApp
-[**View repo →**](https://github.com/Capt-HM/CSearch)
+`[**View repo →**](https://github.com/Capt-HM/CSearch) `
 
 Android contacts app with fast search, account-synced favorites, and password reset.
 `Kotlin` `Jetpack Compose` `Room` `Supabase`
@@ -105,7 +105,7 @@ Web platform that connects customers with painters across Kenya: painter search,
 
 [![Follow on GitHub](https://img.shields.io/github/followers/Capt-HM?label=Follow%20%40Capt-HM&style=for-the-badge&logo=github&color=181717)](https://github.com/Capt-HM)
 
-*Always happy to talk Android, networks, or anything in between.*
+*Always happy to talk Android, networks, Security or anything in between.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" alt="footer" />
 
