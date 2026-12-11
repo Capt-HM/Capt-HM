@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Aviator%20Coder&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Android%20%E2%80%A2%20Web%20%E2%80%A2%20Enterprise%20Networking&descAlignY=60&descSize=18" alt="Aviator Coder banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Captain%20HM&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Android%20%E2%80%A2%20Web%20%E2%80%A2%20Enterprise%20Networking&descAlignY=60&descSize=18" alt="Aviator Coder banner" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=620&lines=Final-year+BSc+Computer+Science+student;I+build+Android+apps+and+web+platforms;I+monitor+and+secure+networks;Based+in+Kenya+%F0%9F%87%B0%F0%9F%87%AA)](https://git.io/typing-svg)
 
@@ -33,13 +33,13 @@ I like structured, iterative development: ship a slice, test it on real devices 
 ## 🚀 Featured projects
 
 ### 🛰️ Intelligent Network Health & Threat Monitoring System (NetMon)
-` [**View repo →**](https://github.com/Capt-HM/Netmon) `
+<!-- [**View repo →**](https://github.com/Capt-HM/Netmon)  -->
 
 Network monitoring that collects SNMP data from a simulated MikroTik/RouterOS network, stores time-series metrics, and surfaces live health and threat insights in a real-time dashboard.
 `Python` `pysnmp` `FastAPI` `Flask` `Redis Streams` `TimescaleDB` `scikit-learn` `React` `WebSockets` `GNS3` `Docker`
 
 ### 📇 ContactSearchApp
-`[**View repo →**](https://github.com/Capt-HM/CSearch) `
+<!-- [**View repo →**](https://github.com/Capt-HM/CSearch) -->
 
 Android contacts app with fast search, account-synced favorites, and password reset.
 `Kotlin` `Jetpack Compose` `Room` `Supabase`
