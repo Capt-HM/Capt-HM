@@ -39,7 +39,7 @@ I like structured, iterative development: ship a slice, test it on real devices 
 - ✅ **Pre-flight:** idea, design, and database ready
 - ✅ **Takeoff:** core app running
 - 🛫 **Climb:** live tracking and map view
-- ⬜ **Cruise:** alerts and offline mode
+- 🛫 **Cruise:** alerts and offline mode
 - ⬜ **Landing:** release and polish
 
 
